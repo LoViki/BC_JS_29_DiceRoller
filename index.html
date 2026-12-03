@@ -8,13 +8,24 @@
 </head>
 <body>
     <div id="container">
-        <h1>Dice Roller</h1>
+        <!-- HUNGARIAN VERSION -->
+        <h1>Kocka dobás</h1>
+        <h6>by Lovas Viktor</h6>
+        <label for="">kockák száma: </label>
+        <input type="number" id="numOfDice" value="1" min="1" max="6">
+        <button onclick="rollDice()">dobás</button>
+        <div id="diceResult"></div>
+        <div id="diceImages"></div>
+
+        <!-- ENGLISH VERSION -->
+        <!--<h1>Dice Roller</h1>
         <label for=""># of dice: </label>
         <input type="number" id="numOfDice" value="1" min="1" max="6">
         <button onclick="rollDice()">Roll Dice</button>
         <div id="diceResult"></div>
-        <div id="diceImages"></div>
+        <div id="diceImages"></div> -->
         <!-- <img src="dice_images\4.png" alt="4.png"> -->
+         
     </div>
     <script src="index.js"></script>
 </body>

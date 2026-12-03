@@ -15,7 +15,7 @@ function rollDice(){
         images.push(`<img src="dice_images/${value}.png" alt="Dice ${value}">`);
     }
     // console.log(values);
-    diceResult.textContent = `dice: ${values.join(", ")}`;
+    diceResult.textContent = `kockák száma: ${values.join(", ")}`;
     diceImages.innerHTML = images.join(``);
 
 
